@@ -1,8 +1,8 @@
 /* Kaliv colour roles. Source: ModelRig assets/design/kaliv-ui-guide/kaliv-ui-tokens.json
    (schema 2.0, dark theme). The names are the ones ModelRig's generated
    kaliv-ui-tokens.css uses. Keep the values aligned with that file;
-   tests/test_ui_assets.py holds them, and holds that nothing below this block
-   names a colour of its own. */
+   tests/test_ui_brand_roles.py holds them: each role is declared once, here, and
+   nothing below this block names a colour of its own. */
 :root {
   --kaliv-canvas: #0B0A09;
   --kaliv-sheet: #120E0A;

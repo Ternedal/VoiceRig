@@ -130,6 +130,8 @@ I **Mine stemmer** kan profiler previewes, importeres, eksporteres, aktiveres i 
 
 I **System** vises runtime/GPU/model/ModelRig-status, repair-flow, secret-safe ModelRig device-token-konfiguration samt download af privacy-redigeret supportpakke. Tokenværdien returneres aldrig fra VoiceRigs config-API; UI'et kan kun se, om et token er konfigureret.
 
+UI'et bruger Kalivs farveroller (varm sort, guld som accent og primær handling, afdæmpede statusfarver). Kilden er ModelRigs `assets/design/kaliv-ui-guide/kaliv-ui-tokens.json`; VoiceRig har værdierne i `:root` øverst i `voicerig/ui/styles.css`, og `tests/test_ui_brand_roles.py` holder dem fast og afviser farver uden for rollerne.
+
 ## `.mrvoice`
 
 `.mrvoice` er en data-only ZIP-container. En profil indeholder mindst:

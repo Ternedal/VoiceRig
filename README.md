@@ -1,6 +1,15 @@
 # VoiceRig
 
-_Documentation baseline: 2026-11-11 · V1 accepteret på RC25 (`release/voicerig-v1-physical-rc25`, `587e6cc`); V1-kandidaten fra 2026-10-01 er bevaret som branch `candidate/v1-20261001` (`9f3e594`); `main` er post-V1-udvikling._
+## Stemmeprøven i Kaliv 2.0.23
+
+Den 27. december 2026 bestod VoiceRig [den fysiske stemmeprøve](https://github.com/Ternedal/ModelRig/issues/2275#issuecomment-8117470218)
+i [Kalivs V1-manifest](https://github.com/Ternedal/ModelRig/issues/2275#issuecomment-8117607579). Kaliv brugte en stemme bygget fra fire klip,
+skiftede til Piper, da VoiceRig stoppede, og skiftede tilbage ved genstart.
+Lytteprøven indgik i vurderingen. Samme person og svarstil i tale og tekst
+er et særskilt [Unified-mål](https://github.com/Ternedal/ModelRig/issues/2264#issuecomment-8235593237).
+
+**VoiceRigs egen udgivelseshistorik** findes i [kandidatpolitikken](docs/RELEASE_CANDIDATE_POLICY.md).
+RC25 og den bevarede oktoberkandidat tilhører den historik.
 
 VoiceRig er et lokalt Windows-system til at lave portable ModelRig-stemmeprofiler ud fra almindelige lyd- og videoklip.
 
